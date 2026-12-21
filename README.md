@@ -40,8 +40,8 @@ IRIS-spectral-data-analysis/
 Download this repository with the green **Code → Download ZIP** button on GitHub, or clone it:
 
 ```bash
-git clone https://github.com/SargamMulay/IRIS-spectral-tutorial.git
-cd IRIS-spectral-tutorial
+git clone https://github.com/SargamMulay/IRIS-spectral-data-analysis.git
+cd IRIS-spectral-data-analysis
 ```
 
 ### 2. Install the Python packages
