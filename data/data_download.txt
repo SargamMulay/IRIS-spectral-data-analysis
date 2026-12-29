@@ -1,0 +1,17 @@
+Download the IRIS data
+
+The tutorial uses an IRIS Level-2 raster observation from 6 January 2025, starting at 01:20:24 UT (OBSID 4204700136). 
+
+Download the raster data from 
+link - https://www.lmsal.com/hek/hcr?cmd=view-event&event-id=ivo%3A%2F%2Fsot.lmsal.com%2FVOEvent%23VOEvent_IRIS_20250106_012024_4204700136_2025-01-06T01%3A20%3A242025-01-06T01%3A20%3A24.xml
+
+
+The notebook needs this file:
+
+iris_l2_20250106_012024_4204700136_raster_t000_r00000.fits
+
+Save this file in the data/ folder. 
+
+These files are not included in this repository because data files are large, and GitHub rejects files over 100 MB. 
+
+More information on the file format is in the IRIS Level-2 data guide - https://iris.lmsal.com/itn26/iris_level2.html

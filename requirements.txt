@@ -1,0 +1,10 @@
+# Python 3.12 or newer is needed (irispy-lmsal requires it).
+numpy
+matplotlib
+astropy
+
+# Imported in the notebook as "irispy". The PyPI package called "irispy" is unrelated.
+irispy-lmsal
+
+# JupyterLab, to open and run the notebook
+jupyterlab
