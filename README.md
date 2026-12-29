@@ -61,7 +61,7 @@ source iris/bin/activate        # on Windows: iris\Scripts\activate
 pip install -r requirements.txt
 ```
 
-IRISpy is installed under the name `irispy-lmsal`. The PyPI package called `irispy` is a different project.
+[IRISpy](https://irispy.readthedocs.io/en/stable/) is installed under the name `irispy-lmsal`. The PyPI package called `irispy` is a different project.
 
 ### 3. Download the IRIS data
 
